@@ -1,0 +1,6 @@
+[submodule "CommentService"]
+	path = CommentService
+	url = git@github.com:manoelsslima/CommentService.git
+[submodule "ModerationService"]
+	path = ModerationService
+	url = git@github.com:manoelsslima/ModerationService.git
